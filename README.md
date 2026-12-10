@@ -40,8 +40,8 @@ SUBCOMMANDS:
 
 <span class="prompt">virtualroot@deepset:~$</span> <kbd>deepset jobs</kbd>
 
-• <a href="https://jobs.ashbyhq.com/deepsetai/0f272bd8-6d4a-4986-ae00-8f78ac34a9ff?utm_source=rEgDLw5B8Q">Forward Deployed Engineering Manager</a>
 • <a href="https://jobs.ashbyhq.com/deepsetai/a5627218-2fd4-4dab-8ee7-63f232a2ca9f?utm_source=rEgDLw5B8Q">Forward Deployed Engineer (German speaking)</a>
 • <a href="https://jobs.ashbyhq.com/deepsetai/660670b7-fdd3-49a4-8a3f-4d9904cbda32?utm_source=rEgDLw5B8Q">Solution Engineer (SRE)</a>
+• <a href="https://jobs.ashbyhq.com/deepsetai/bc76c07a-dc0e-4c00-b4c8-09587ea1d7a8?utm_source=rEgDLw5B8Q">Value Engineer</a>
 
 <span class="prompt">virtualroot@deepset:~$</span> <span class="cursor">█</span></samp></pre>
