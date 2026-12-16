@@ -42,5 +42,6 @@ SUBCOMMANDS:
 
 • <a href="https://jobs.ashbyhq.com/deepsetai/660670b7-fdd3-49a4-8a3f-4d9904cbda32?utm_source=rEgDLw5B8Q">Solution Engineer (SRE)</a>
 • <a href="https://jobs.ashbyhq.com/deepsetai/bc76c07a-dc0e-4c00-b4c8-09587ea1d7a8?utm_source=rEgDLw5B8Q">Value Engineer</a>
+• <a href="https://jobs.ashbyhq.com/deepsetai/cf55e304-c098-4caa-a47a-4163eee6714c?utm_source=rEgDLw5B8Q">SRE Engineer</a>
 
 <span class="prompt">virtualroot@deepset:~$</span> <span class="cursor">█</span></samp></pre>
